@@ -1,0 +1,36 @@
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backend (Python)
+Backend/__pycache__/
+Backend/*.py[cod]
+Backend/*$py.class
+Backend/.env
+Backend/venv/
+Backend/.venv/
+Backend/env/
+Backend/.pytest_cache/
+Backend/.python-version
+
+# Frontend (Node/React)
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.development.local
+Frontend/.env.test.local
+Frontend/.env.production.local
+Frontend/npm-debug.log*
+Frontend/yarn-debug.log*
+Frontend/yarn-error.log*
+Frontend/.next/
+Frontend/out/
+
+# General
+.DS_Store
+Thumbs.db

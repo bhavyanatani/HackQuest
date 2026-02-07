@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+redis
+pymongo
+google-generativeai
+python-dotenv
+websockets

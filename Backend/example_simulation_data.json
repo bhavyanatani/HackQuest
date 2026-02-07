@@ -1,0 +1,127 @@
+{
+  "simulation_metadata": {
+    "name": "Trade War Simulation: Tech & Agriculture Conflict",
+    "description": "A trace of a 3-round simulation showing escalation between USA and China.",
+    "version": "1.0.0"
+  },
+  "initial_state": {
+    "round": 0,
+    "countries": {
+      "USA": {
+        "gdp": 20000,
+        "welfare": 0,
+        "political_pressure": 0.6
+      },
+      "China": {
+        "gdp": 17000,
+        "welfare": 0,
+        "political_pressure": 0.7
+      }
+    },
+    "active_tariffs": {}
+  },
+  "round_history": [
+    {
+      "round": 1,
+      "event": "Escalation Start",
+      "agent_decisions": [
+        {
+          "country": "USA",
+          "action": "impose_tariff",
+          "target_country": "China",
+          "sector": "tech",
+          "tariff_rate": 0.15,
+          "thought": "China's tech exports are threatening domestic firms. Implementing a 15% tariff to protect local manufacturing and reduce trade deficit in high-tech sectors."
+        },
+        {
+          "country": "China",
+          "action": "do_nothing",
+          "thought": "Monitoring USA's initial moves. Maintaining stability to encourage continued trade flow for now."
+        }
+      ],
+      "economic_impact": {
+        "welfare_change": {
+          "USA": -5.2,
+          "China": -12.8
+        },
+        "total_welfare": {
+          "USA": -5.2,
+          "China": -12.8
+        }
+      },
+      "shock": null
+    },
+    {
+      "round": 2,
+      "event": "Retaliation",
+      "agent_decisions": [
+        {
+          "country": "USA",
+          "action": "do_nothing",
+          "thought": "Initial tariff is in effect. Waiting to see if China negotiates or retaliates before escalating further."
+        },
+        {
+          "country": "China",
+          "action": "impose_tariff",
+          "target_country": "USA",
+          "sector": "agriculture",
+          "tariff_rate": 0.2,
+          "thought": "Retaliating against the tech tariff by targeting the US agricultural sector. This creates political pressure in US farming regions while sourcing alternatives from Brazil/Russia."
+        }
+      ],
+      "economic_impact": {
+        "welfare_change": {
+          "USA": -15.4,
+          "China": -8.1
+        },
+        "total_welfare": {
+          "USA": -20.6,
+          "China": -20.9
+        }
+      },
+      "shock": {
+        "name": "Supply Chain Disruption",
+        "impact": "Increased shipping costs globally",
+        "welfare_penalty": 0.05
+      }
+    },
+    {
+      "round": 3,
+      "event": "Secondary Impact",
+      "agent_decisions": [
+        {
+          "country": "USA",
+          "action": "increase_tariff",
+          "target_country": "China",
+          "sector": "tech",
+          "tariff_rate": 0.25,
+          "thought": "Counter-retaliation. Increasing tech tariff to 25% after China's move on agriculture. Seeking to maximize leverage before the next G20 summit."
+        },
+        {
+          "country": "China",
+          "action": "reduce_tariff",
+          "target_country": "USA",
+          "sector": "energy",
+          "tariff_rate": 0.0,
+          "thought": "Strategically reducing energy barriers to attract non-US trade partners and stabilize domestic manufacturing costs during the tech war."
+        }
+      ],
+      "economic_impact": {
+        "welfare_change": {
+          "USA": -22.1,
+          "China": -18.5
+        },
+        "total_welfare": {
+          "USA": -42.7,
+          "China": -39.4
+        }
+      },
+      "shock": null
+    }
+  ],
+  "system_learning_summary": {
+    "key_trend": "Tit-for-tat escalation observed in tech/agri sectors.",
+    "agent_behavior_analysis": "USA agent prioritizes domestic sector protection (Aggressive). China agent uses strategic diversification and targeted retaliation (Adaptive).",
+    "economic_consensus": "Global welfare decreased by 8.2% over 3 rounds due to compound effects of tariffs and supply chain shocks."
+  }
+}
